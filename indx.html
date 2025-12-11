@@ -1,0 +1,188 @@
+!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>موقعي الشخصي</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto 40px;
+      padding: 0 15px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+      color: #1f2933;
+      border-right: 4px solid #2563eb;
+      padding-right: 10px;
+    }
+
+    .card p {
+      line-height: 1.8;
+      margin: 0 0 10px;
+    }
+
+    .skills-list, .links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills-list li {
+      background: #e5edff;
+      color: #1d4ed8;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .links-list li a {
+      text-decoration: none;
+      color: #2563eb;
+      font-weight: 500;
+    }
+
+    .links-list li a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-item {
+      margin-bottom: 8px;
+    }
+
+    .contact-label {
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.85rem;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .card {
+        padding: 16px 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- رأس الصفحة -->
+  <header>
+    <h1>رحيــل محمــد</h1>
+    <p>معلّم / طالب / مهتم بتطوير اللغة الإنجليزية واختبار STEP</p>
+  </header>
+
+  <div class="container">
+    <!-- عني -->
+    <section class="card">
+      <h2>من أنا</h2>
+      <p>
+        أهلاً وسهلاً، أنا رحيل محمد. مهتم بتطوير نفسي في اللغة الإنجليزية
+        والاستعداد للاختبارات القياسية مثل STEP، وأحب التعلم الذاتي والعمل
+        على مشروعات تعليمية تفاعلية.
+      </p>
+      <p>
+        يمكنك تعديل هذا النص بما يناسبك، وكتابة معلومات عنك: خبراتك، دراستك،
+        أهدافك، وهواياتك.
+      </p>
+    </section>
+
+    <!-- المهارات -->
+    <section class="card">
+      <h2>مهاراتي</h2>
+      <ul class="skills-list">
+        <li>اللغة الإنجليزية</li>
+        <li>اختبار STEP</li>
+        <li>استخدام الحاسب</li>
+        <li>التعليم الإلكتروني</li>
+        <li>إنشاء اختبارات تفاعلية</li>
+      </ul>
+      <p style="margin-top:15px;">
+        يمكنك إضافة أو حذف المهارات كما تشاء، فقط عدّل العناصر الموجودة في هذه القائمة.
+      </p>
+    </section>
+
+    <!-- روابط وأعمال -->
+    <section class="card">
+      <h2>مشروعات وروابط</h2>
+      <ul class="links-list">
+        <li><a href="#" target="_blank">نموذج اختبار STEP تجريبي</a></li>
+        <li><a href="#" target="_blank">نموذج استماع تفاعلي</a></li>
+        <li><a href="#" target="_blank">ملف السيرة الذاتية (CV)</a></li>
+      </ul>
+      <p style="margin-top:15px;">
+        يمكنك وضع روابط لاختباراتك في Google Forms، أو ملفاتك في جوجل درايف،
+        أو أي شيء تريد مشاركته.
+      </p>
+    </section>
+
+    <!-- تواصل -->
+    <section class="card">
+      <h2>التواصل</h2>
+      <div class="contact-item">
+        <span class="contact-label">البريد الإلكتروني:</span>
+        <span>youremail@example.com</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">رقم الجوال:</span>
+        <span>0500158337</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">واتساب:</span>
+        <span>ضع رابط الواتساب أو رقمك</span>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    &copy; جميع الحقوق محفوظة لصاحب الموقع.
+  </footer>
+</body>
+</html>
